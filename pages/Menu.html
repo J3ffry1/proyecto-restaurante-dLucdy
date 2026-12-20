@@ -1,91 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú | Restaurante D’Lucdy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | Restaurante D’Lucdy</title>
+  <link rel="stylesheet" href="../style/Menu.css">
 </head>
-
 <body>
-
-    <header>
-        <img src="imagenes/etiqueta.jpeg" alt="Logotipo del restaurante D’Lucdy" width="145">
-
-        <h1>Restaurante D’Lucdy</h1>
-        <p><strong>Almuerzos con sazón manaba</strong></p>
-
-        <nav>
-            <a href="index.html">Inicio</a> |
-            <a href="nosotros.html">Nosotros</a> |
-            <a href="menu.html">Menú</a> |
-            <a href="galeria.html">Galería</a> |
-            <a href="contacto.html">Contacto</a>
-        </nav>
-    </header>
-
-    <hr>
-
-    <main>
-        <h2>Nuestro menú</h2>
-        <p>Disfruta de nuestros platos con sazón casera.</p>
-
-        <!-- Cambia los nombres y precios por los reales. -->
-        <!-- Guarda las cuatro fotos en la carpeta imagenes. -->
-        <table border="1" width="90%" cellpadding="15" cellspacing="0">
-            <caption><strong>Platos y precios</strong></caption>
-
-            <tr>
-                <th width="30%">Foto</th>
-                <th width="45%">Plato</th>
-                <th width="25%">Precio</th>
-            </tr>
-
-            <tr>
-                <td align="center">
-                    <img src="imagenes/plato1.jpeg" alt="Seco de pollo" width="280">
-                </td>
-                <td align="center">Seco de pollo</td>
-                <td align="center"><strong>$3.00</strong></td>
-            </tr>
-
-            <tr>
-                <td align="center">
-                    <img src="imagenes/plato2.jpeg" alt="Bollo de verde al horno" width="280">
-                </td>
-                <td align="center">Bollo de verde al horno</td>
-                <td align="center"><strong>$1.75</strong></td>
-            </tr>
-
-            <tr>
-                <td align="center">
-                    <img src="imagenes/plato3.jpeg" alt="Empanadas" width="280">
-                </td>
-                <td align="center">Empanadas</td>
-                <td align="center"><strong>$0.50</strong></td>
-            </tr>
-
-            <tr>
-                <td align="center">
-                    <img src="imagenes/plato4.jpeg" alt="Tonga manaba" width="280">
-                </td>
-                <td align="center">Tonga manaba</td>
-                <td align="center"><strong>$5.00</strong></td>
-            </tr>
-        </table>
-        <h3>¡Te esperamos!</h3>
-        <p>Consulta en nuestro local los platos disponibles del día.</p>
-    </main>
-
-    <hr>
-
-    <footer>
-        <p>
-            Restaurante D’Lucdy · Proyecto académico ESPE ·
-            Iker Guallo y Jeffry Vera
-        </p>
-    </footer>
-
+<header>
+  <div class="ancho barra">
+    <a class="marca" href="../index.html"><img src="../imagenes/etiqueta.jpeg" alt="D’Doña Lu"> D’Lucdy</a>
+    <nav aria-label="Principal">
+      <a href="../index.html">Inicio</a>
+      <a href="../pages/Menu.html" aria-current="page">Menú</a>
+      <a href="../pages/nosotros.html">Nosotros</a>
+      <a href="../pages/galeria.html">Galería</a>
+      <a href="../pages/contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="ancho bloque">
+  <p class="etiqueta">Cocina manabita</p>
+<h1>Nuestro menú</h1>
+  <p>Precios de referencia en dólares. Consulta qué platos tenemos hoy y confirma el precio antes de tu visita.</p>
+  <div class="carta"><article>
+  <img src="../imagenes/plato1.jpeg" alt="Seco de pollo">
+  <div><h3>Seco de pollo</h3><strong>$3,00</strong></div>
+</article>
+<article>
+  <img src="../imagenes/plato2.jpeg" alt="Bollo de verde al horno">
+  <div><h3>Bollo de verde al horno</h3><strong>$1,75</strong></div>
+</article>
+<article>
+  <img src="../imagenes/plato3.jpeg" alt="Empanadas">
+  <div><h3>Empanadas</h3><strong>$0,50</strong></div>
+</article>
+<article>
+  <img src="../imagenes/plato4.jpeg" alt="Tonga manaba">
+  <div><h3>Tonga manaba</h3><strong>$5,00</strong></div>
+</article></div>
+  <a class="boton" href="https://www.facebook.com/profile.php?id=100064794289431">Consultar en Facebook</a> <a class="ruta" href="../pages/galeria.html">Ver galería →</a>
+</section>
+</main>
+<footer>
+  <div class="ancho barra">
+    <div><strong>Restaurante D’Lucdy</strong><br>El Colono · Santo Domingo</div>
+    <a href="../pages/contacto.html">Contacto y ubicación</a>
+    <small>Proyecto académico ESPE<br>Iker Guallo y Jeffry Vera</small>
+  </div>
+</footer>
 </body>
-
 </html>
