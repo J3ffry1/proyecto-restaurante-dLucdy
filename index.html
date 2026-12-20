@@ -1,31 +1,67 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index | Restaurante D’Lucdy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Restaurante D’Lucdy</title>
+  <link rel="stylesheet" href="style/index.css">
 </head>
-
 <body>
-    <header>
-        <img src="imagenes/etiqueta.jpeg" alt="Logotipo del restaurante D’Lucdy" width="200">
-        <h1>Restaurante D’Lucdy</h1>
-        <p><strong>Almuerzos con sazón manaba</strong></p>
-        <nav><a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> | <a href="menu.html">Menú</a> | <a
-                href="galeria.html">Galería</a> | <a href="contacto.html">Contacto</a></nav>
-    </header>
-    <hr>
-    <main>
-        <h2>Bienvenidos</h2>
-        <p>Conoce nuestros almuerzos con <em>sazón manaba</em>, nuestra historia y opciones de contacto.</p><img
-            src="imagenes/logo.jpeg" alt="Banner de almuerzos del restaurante" width="550">
-        <p><a href="menu.html">Conoce nuestro menú</a></p>
-    </main>
-    <hr>
-    <footer>
-        <p>Restaurante D’Lucdy · Proyecto académico ESPE · Iker Guallo y Jeffry Vera</p>
-    </footer>
+<header>
+  <div class="ancho barra">
+    <a class="marca" href="index.html"><img src="imagenes/etiqueta.jpeg" alt="D’Doña Lu"> D’Lucdy</a>
+    <nav aria-label="Principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="pages/Menu.html">Menú</a>
+      <a href="pages/nosotros.html">Nosotros</a>
+      <a href="pages/galeria.html">Galería</a>
+      <a href="pages/contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="portada">
+  <div class="ancho doble">
+    <div>
+      <p class="etiqueta">El Colono · Santo Domingo</p>
+<h1>Almuerzos con <em>sazón manaba</em></h1>
+      <p>Desde un bollo de verde hasta una tonga envuelta en hoja de plátano. Descubre el sabor de Manabí en D’Lucdy.</p>
+      <a class="boton" href="pages/Menu.html">Ver el menú</a> <a class="ruta" href="pages/contacto.html">Cómo llegar →</a>
+    </div>
+    <img src="imagenes/platom4.png" alt="Tonga manaba con arroz, pollo y maduro sobre hoja de plátano">
+  </div>
+</section>
+<section class="ancho bloque">
+  <p class="etiqueta">De nuestra cocina</p>
+  <h2>¿Qué te apetece hoy?</h2>
+  <div class="carta"><article>
+  <img src="imagenes/plato1.jpeg" alt="Seco de pollo">
+  <div><h3>Seco de pollo</h3><strong>$3,00</strong></div>
+</article>
+<article>
+  <img src="imagenes/plato2.jpeg" alt="Bollo de verde al horno">
+  <div><h3>Bollo de verde al horno</h3><strong>$1,75</strong></div>
+</article>
+<article>
+  <img src="imagenes/plato3.jpeg" alt="Empanadas">
+  <div><h3>Empanadas</h3><strong>$0,50</strong></div>
+</article>
+<article>
+  <img src="imagenes/plato4.jpeg" alt="Tonga manaba">
+  <div><h3>Tonga manaba</h3><strong>$5,00</strong></div>
+</article></div>
+</section>
+<section class="ancho doble bloque">
+  <img src="imagenes/local.jpeg" alt="Fachada del restaurante en El Colono">
+  <div><h2>Una mesa en El Colono</h2><p>En Santo Domingo de los Tsáchilas compartimos las recetas que nos recuerdan los almuerzos en casa.</p><a class="boton" href="pages/nosotros.html">Conoce nuestra historia</a></div>
+</section>
+</main>
+<footer>
+  <div class="ancho barra">
+    <div><strong>Restaurante D’Lucdy</strong><br>El Colono · Santo Domingo</div>
+    <a href="pages/contacto.html">Contacto y ubicación</a>
+    <small>Proyecto académico ESPE<br>Iker Guallo y Jeffry Vera</small>
+  </div>
+</footer>
 </body>
-
 </html>
